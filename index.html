@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Honduras 504 | Authentic Honduran Cuisine – Katy, TX</title>
+  <meta name="description" content="Honduras 504 – Authentic Honduran food in Katy, TX. Visit us at 20151 FM 529 #600, Katy, TX 77449." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-flag">🇭🇳</span>
+        <span>Honduras <strong>504</strong></span>
+      </a>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#menu" class="nav__link">Menu</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__overlay"></div>
+    <div class="hero__content container">
+      <p class="hero__eyebrow">Welcome to</p>
+      <h1 class="hero__title">Honduras <span>504</span></h1>
+      <p class="hero__subtitle">Authentic Honduran Flavors in the Heart of Katy, TX</p>
+      <div class="hero__cta">
+        <a href="#menu" class="btn btn--primary">Explore Our Menu</a>
+        <a href="#contact" class="btn btn--outline">Find Us</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__image-wrap">
+        <div class="about__image-card about__image-card--main">
+          <div class="about__img-placeholder about__img-placeholder--1">
+            <span>🍽️</span>
+          </div>
+        </div>
+        <div class="about__image-card about__image-card--accent">
+          <div class="about__img-placeholder about__img-placeholder--2">
+            <span>🫔</span>
+          </div>
+        </div>
+        <div class="about__badge">
+          <span class="about__badge-icon">🇭🇳</span>
+          <span class="about__badge-text">100%<br/>Authentic</span>
+        </div>
+      </div>
+      <div class="about__content">
+        <p class="section__eyebrow">Our Story</p>
+        <h2 class="section__title">A Taste of Honduras,<br/>Right Here in Katy</h2>
+        <p class="about__text">
+          Honduras 504 was born from a love of family, tradition, and the rich culinary heritage
+          of Honduras. We bring you the bold, vibrant flavors of Central America — from sizzling
+          baleadas and hearty soups to slow-cooked meats and tropical drinks — all made with
+          fresh, authentic ingredients.
+        </p>
+        <p class="about__text">
+          Whether you're a longtime fan of Honduran cuisine or trying it for the first time,
+          we welcome you like family. Come in, sit down, and let us take you on a flavorful
+          journey to Honduras.
+        </p>
+        <div class="about__features">
+          <div class="about__feature">
+            <span class="about__feature-icon">🌿</span>
+            <div>
+              <strong>Fresh Ingredients</strong>
+              <p>Prepared daily with authentic recipes</p>
+            </div>
+          </div>
+          <div class="about__feature">
+            <span class="about__feature-icon">👨‍🍳</span>
+            <div>
+              <strong>Family Recipes</strong>
+              <p>Passed down through generations</p>
+            </div>
+          </div>
+          <div class="about__feature">
+            <span class="about__feature-icon">❤️</span>
+            <div>
+              <strong>Made with Love</strong>
+              <p>Every dish crafted with care</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <p class="section__eyebrow center">What We Serve</p>
+      <h2 class="section__title center">Our Menu</h2>
+      <p class="menu__intro center">
+        From breakfast baleadas to hearty dinner plates — every dish is made fresh
+        and bursting with authentic Honduran flavor.
+      </p>
+
+      <div class="menu__tabs" id="menuTabs">
+        <button class="menu__tab active" data-tab="specialties">Specialties</button>
+        <button class="menu__tab" data-tab="plates">Plates</button>
+        <button class="menu__tab" data-tab="soups">Soups</button>
+        <button class="menu__tab" data-tab="drinks">Drinks &amp; Desserts</button>
+      </div>
+
+      <!-- Specialties -->
+      <div class="menu__panel active" id="tab-specialties">
+        <div class="menu__grid">
+          <div class="menu__card">
+            <div class="menu__card-icon">🫔</div>
+            <div class="menu__card-body">
+              <h3>Baleadas</h3>
+              <p>Thick flour tortilla filled with refried beans, cream, and cheese. Add eggs, meat, or avocado.</p>
+              <span class="menu__tag">Most Popular</span>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🌽</div>
+            <div class="menu__card-body">
+              <h3>Tamales Hondureños</h3>
+              <p>Corn masa stuffed with seasoned pork, wrapped in banana leaves and steamed to perfection.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🍗</div>
+            <div class="menu__card-body">
+              <h3>Pollo con Tajadas</h3>
+              <p>Crispy fried chicken served with fried plantain strips and a fresh curtido salad.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🥩</div>
+            <div class="menu__card-body">
+              <h3>Carne Asada</h3>
+              <p>Grilled seasoned beef served with rice, beans, tortillas, and chimol sauce.</p>
+              <span class="menu__tag">Chef's Pick</span>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🍤</div>
+            <div class="menu__card-body">
+              <h3>Camarones al Ajillo</h3>
+              <p>Garlic shrimp sautéed in butter and spices, served with rice and fried plantains.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🥗</div>
+            <div class="menu__card-body">
+              <h3>Pastelitos</h3>
+              <p>Fried pastry pockets stuffed with seasoned ground meat and vegetables.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plates -->
+      <div class="menu__panel" id="tab-plates">
+        <div class="menu__grid">
+          <div class="menu__card">
+            <div class="menu__card-icon">🍛</div>
+            <div class="menu__card-body">
+              <h3>Plato Típico</h3>
+              <p>A hearty combination of beef, beans, rice, fried plantains, chimol, and cream.</p>
+              <span class="menu__tag">Most Popular</span>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🐷</div>
+            <div class="menu__card-body">
+              <h3>Chicharrón con Yuca</h3>
+              <p>Crispy fried pork served with boiled yuca and a tangy curtido topping.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🌯</div>
+            <div class="menu__card-body">
+              <h3>Enchiladas Hondureñas</h3>
+              <p>Corn tortillas topped with seasoned ground beef, chimol, cheese, and cream.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🥚</div>
+            <div class="menu__card-body">
+              <h3>Desayuno Hondureño</h3>
+              <p>Eggs, refried beans, plantains, cream, cheese, and fresh tortillas.</p>
+              <span class="menu__tag">Breakfast</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soups -->
+      <div class="menu__panel" id="tab-soups">
+        <div class="menu__grid">
+          <div class="menu__card">
+            <div class="menu__card-icon">🍲</div>
+            <div class="menu__card-body">
+              <h3>Sopa de Res</h3>
+              <p>Traditional beef soup with yuca, corn, chayote, and fresh vegetables.</p>
+              <span class="menu__tag">House Specialty</span>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🦴</div>
+            <div class="menu__card-body">
+              <h3>Mondongo</h3>
+              <p>Slow-cooked tripe soup with vegetables in a flavorful broth. A beloved classic.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🐔</div>
+            <div class="menu__card-body">
+              <h3>Sopa de Pollo</h3>
+              <p>Hearty chicken soup packed with vegetables, herbs, and homemade broth.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🌊</div>
+            <div class="menu__card-body">
+              <h3>Tapado de Mariscos</h3>
+              <p>Rich coconut seafood stew with shrimp, fish, and plantains. A coastal treasure.</p>
+              <span class="menu__tag">Coastal Favorite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks & Desserts -->
+      <div class="menu__panel" id="tab-drinks">
+        <div class="menu__grid">
+          <div class="menu__card">
+            <div class="menu__card-icon">🥤</div>
+            <div class="menu__card-body">
+              <h3>Horchata</h3>
+              <p>Creamy rice-based drink with cinnamon and a touch of vanilla. Refreshing and sweet.</p>
+              <span class="menu__tag">Fan Favorite</span>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🍹</div>
+            <div class="menu__card-body">
+              <h3>Licuados Naturales</h3>
+              <p>Fresh fruit smoothies made with seasonal tropical fruits and milk or water.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">☕</div>
+            <div class="menu__card-body">
+              <h3>Café Hondureño</h3>
+              <p>Rich, bold Honduran coffee — one of the world's finest. Served hot or iced.</p>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🍮</div>
+            <div class="menu__card-body">
+              <h3>Flan de Coco</h3>
+              <p>Silky coconut flan with a golden caramel topping. A perfect sweet finish.</p>
+              <span class="menu__tag">Dessert</span>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🍌</div>
+            <div class="menu__card-body">
+              <h3>Tajadas con Crema</h3>
+              <p>Sweet fried plantain slices drizzled with cream and sprinkled with cheese.</p>
+              <span class="menu__tag">Dessert</span>
+            </div>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-icon">🫖</div>
+            <div class="menu__card-body">
+              <h3>Agua de Jamaica</h3>
+              <p>Refreshing hibiscus flower tea, served chilled with a hint of lemon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="why section">
+    <div class="container">
+      <p class="section__eyebrow center">Why Honduras 504?</p>
+      <h2 class="section__title center">More Than Just a Meal</h2>
+      <div class="why__grid">
+        <div class="why__card">
+          <div class="why__icon">🏡</div>
+          <h3>Family Atmosphere</h3>
+          <p>We treat every guest like family. A warm, welcoming space for everyone.</p>
+        </div>
+        <div class="why__card">
+          <div class="why__icon">🌎</div>
+          <h3>Authentic Recipes</h3>
+          <p>Dishes straight from Honduras, made the traditional way with no shortcuts.</p>
+        </div>
+        <div class="why__card">
+          <div class="why__icon">🥗</div>
+          <h3>Fresh Daily</h3>
+          <p>Ingredients sourced fresh every day to guarantee the best quality and flavor.</p>
+        </div>
+        <div class="why__card">
+          <div class="why__icon">⭐</div>
+          <h3>Community Loved</h3>
+          <p>A staple of the Katy community, trusted by families near and far.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <p class="section__eyebrow center">A Feast for the Eyes</p>
+      <h2 class="section__title center">Gallery</h2>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--lg">
+          <div class="gallery__placeholder">
+            <span>🍽️</span>
+            <p>Signature Plato Típico</p>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__placeholder">
+            <span>🫔</span>
+            <p>Fresh Baleadas</p>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__placeholder">
+            <span>🍲</span>
+            <p>Sopa de Res</p>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__placeholder">
+            <span>🥤</span>
+            <p>Horchata &amp; Licuados</p>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--lg">
+          <div class="gallery__placeholder">
+            <span>🌮</span>
+            <p>Enchiladas Hondureñas</p>
+          </div>
+        </div>
+        <div class="gallery__item">
+          <div class="gallery__placeholder">
+            <span>🍮</span>
+            <p>Flan de Coco</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="section__eyebrow">Visit Us</p>
+        <h2 class="section__title">Come Find Us<br/>in Katy, TX</h2>
+        <p class="contact__tagline">We'd love to see you. Stop by for a meal, or give us a call!</p>
+
+        <div class="contact__details">
+          <div class="contact__detail">
+            <div class="contact__detail-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>20151 FM 529 #600<br/>Katy, TX 77449</p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <p>
+                Mon – Thu: 9:00 AM – 9:00 PM<br/>
+                Fri – Sat: 9:00 AM – 10:00 PM<br/>
+                Sunday: 10:00 AM – 8:00 PM
+              </p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+12815040000">(281) 504-0000</a></p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">📘</div>
+            <div>
+              <strong>Follow Us</strong>
+              <p>Find us on Facebook &amp; Instagram<br/>for specials and updates!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact__map-wrap">
+        <div class="contact__map">
+          <iframe
+            title="Honduras 504 Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3464.7!2d-95.7695!3d29.8174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s20151+FM+529+%23600%2C+Katy%2C+TX+77449!5e0!3m2!1sen!2sus!4v1000000000000"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <a
+          href="https://www.google.com/maps/dir/?api=1&destination=20151+FM+529+%23600+Katy+TX+77449"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--primary contact__directions-btn">
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-flag">🇭🇳</span>
+        <span class="footer__name">Honduras <strong>504</strong></span>
+        <p>Authentic Honduran Cuisine<br/>Katy, TX 77449</p>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__hours">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Thu: 9AM – 9PM</li>
+          <li>Fri – Sat: 9AM – 10PM</li>
+          <li>Sun: 10AM – 8PM</li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 20151 FM 529 #600, Katy, TX 77449</li>
+          <li>📞 <a href="tel:+12815040000">(281) 504-0000</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 Honduras 504. All rights reserved. | Katy, TX</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
